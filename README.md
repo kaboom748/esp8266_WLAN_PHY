@@ -1,3 +1,6 @@
+YES !!! DIRECT IQ RECEIVE AND TRANSMIT
+<img width="1302" height="733" alt="Capture d’écran 2026-12-19 220419" src="https://github.com/user-attachments/assets/e5e61a09-a2ba-4478-9d58-faf892254ad7" />
+
 **Pour un résumé détaillé de l'ensemble du projet, veuillez vous référer au document PDF.**
 **For a detailed summary of the entire project, please refer to the PDF document.**
 https://github.com/kaboom748/ESPBoOm8266 (SDR) :)
